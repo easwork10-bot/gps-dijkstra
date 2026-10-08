@@ -69,9 +69,9 @@ public class DemoApp extends JFrame {
     }
 
     private void loadData() throws IOException {
-        // Adjust these paths as necessary
-        String vertexFile = "C:\\AlgoritmerPROJEKT/760_tatorter.csv";
-        String edgeFile = "C:\\AlgoritmerPROJEKT/edges_760_tatorter.csv";
+        // Default to repository root; override with -Dgps.data.dir=/path/to/data.
+        String vertexFile = java.nio.file.Paths.get(System.getProperty("gps.data.dir", "."), "760_tatorter.csv").toString();
+        String edgeFile = java.nio.file.Paths.get(System.getProperty("gps.data.dir", "."), "edges_760_tatorter.csv").toString();
 
         graph.readVertexFile(vertexFile);
         graph.readEdgeFile(edgeFile);

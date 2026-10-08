@@ -1,0 +1,2 @@
+Target vertex set to: Valbo
+Shortest path from Gävle to Valbo: Gävle -> Valbo

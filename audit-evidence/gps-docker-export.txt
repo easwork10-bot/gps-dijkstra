@@ -1,0 +1,59 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 929B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/maven:3.9.9-eclipse-temurin-11@sha256:8d3b35643e52d707b16a3e9b52698be1b75c2b45beb5d0e37d35e881f0a18ced
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 104B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [build 1/7] FROM docker.io/library/maven:3.9.9-eclipse-temurin-11@sha256:8d3b35643e52d707b16a3e9b52698be1b75c2b45beb5d0e37d35e881f0a18ced
+#5 resolve docker.io/library/maven:3.9.9-eclipse-temurin-11@sha256:8d3b35643e52d707b16a3e9b52698be1b75c2b45beb5d0e37d35e881f0a18ced 0.1s done
+#5 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 876B done
+#4 DONE 0.1s
+
+#6 [build 2/7] WORKDIR /workspace
+#6 CACHED
+
+#7 [build 3/7] COPY pom.xml ./
+#7 CACHED
+
+#8 [build 4/7] COPY GPSprojekt/src ./GPSprojekt/src
+#8 CACHED
+
+#9 [build 5/7] COPY src/test ./src/test
+#9 CACHED
+
+#10 [build 6/7] COPY 760_tatorter.csv edges_760_tatorter.csv ./
+#10 CACHED
+
+#11 [build 7/7] RUN mvn -B clean verify
+#11 CACHED
+
+#12 [artifacts 1/4] COPY --from=build /workspace/target/gps-dijkstra.jar /gps-dijkstra.jar
+#12 DONE 0.1s
+
+#13 [artifacts 2/4] COPY --from=build /workspace/760_tatorter.csv /760_tatorter.csv
+#13 DONE 0.2s
+
+#14 [artifacts 3/4] COPY --from=build /workspace/edges_760_tatorter.csv /edges_760_tatorter.csv
+#14 DONE 0.2s
+
+#15 [artifacts 4/4] COPY --from=build /workspace/target/surefire-reports /test-reports
+#15 DONE 0.2s
+
+#16 exporting to client directory
+#16 copying files 142.63kB 0.1s done
+#16 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/hotvrzjsa16nltsjwzrlvxujd

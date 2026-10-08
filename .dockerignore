@@ -1,0 +1,8 @@
+.git
+.idea
+.settings
+target
+*.zip
+*.class
+*.log
+audit-evidence

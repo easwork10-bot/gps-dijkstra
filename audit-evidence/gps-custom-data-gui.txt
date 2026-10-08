@@ -1,0 +1,3 @@
+Target vertex set to: Valbo
+Shortest path from G�vle to Valbo: G�vle -> Valbo
+Visible windows at startup: 1
