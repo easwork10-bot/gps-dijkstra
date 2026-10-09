@@ -5,15 +5,11 @@ import java.nio.charset.StandardCharsets;
 import java.util.*;
 
 public class Graph implements IGraph {
-    private Map<String, Vertex> vertexMap = new HashMap<>();
-    private List<Vertex> vertexList = new ArrayList<>();
-    private List<Edge> edgeList = new ArrayList<>();
+    private final Map<String, Vertex> vertexMap = new HashMap<>();
+    private final List<Vertex> vertexList = new ArrayList<>();
+    private final List<Edge> edgeList = new ArrayList<>();
     private Vertex startVertex;
     private Vertex targetVertex;
-
-    public Graph() {
-        // Default constructor
-    }
 
     @Override
     public void setStartVertex(String startVertexName) {
@@ -68,7 +64,7 @@ public class Graph implements IGraph {
         Edge edge = new Edge(fromVertex, toVertex, weight);
         edgeList.add(edge);
         fromVertex.addEdge(edge);
-        // Adding the edge in the opposite direction for bidirectional graph
+        // Adjacency is bidirectional; edgeList keeps one entry per input edge.
         Edge reverseEdge = new Edge(toVertex, fromVertex, weight);
         toVertex.addEdge(reverseEdge);
     }
@@ -97,16 +93,17 @@ public class Graph implements IGraph {
     }
 
     private void dijkstra(String start) {
-        PriorityQueue<Vertex> priorityQueue = new PriorityQueue<>(Comparator.comparingDouble(Vertex::getDistance));
-        Vertex startVertex = vertexMap.get(start);
+        PriorityQueue<Vertex> priorityQueue =
+                new PriorityQueue<>(Comparator.comparingDouble(Vertex::getDistance));
+        Vertex sourceVertex = vertexMap.get(start);
 
-        if (startVertex == null) {
+        if (sourceVertex == null) {
             throw new NoSuchElementException("Start vertex not found");
         }
 
         for (Vertex vertex : vertexMap.values()) {
             vertex.setPredecessor(null);
-            if (vertex == startVertex) {
+            if (vertex == sourceVertex) {
                 vertex.setDistance(0);
             } else {
                 vertex.setDistance(Double.POSITIVE_INFINITY);
@@ -167,13 +164,13 @@ public class Graph implements IGraph {
     }
 
     @Override
-    public void findShortestPath(String start_id) {
-        dijkstra(start_id);
+    public void findShortestPath(String startId) {
+        dijkstra(startId);
     }
 
     @Override
-    public void findShortestPath(Vertex start_vertex) {
-        dijkstra(start_vertex.getName());
+    public void findShortestPath(Vertex startVertex) {
+        dijkstra(startVertex.getName());
     }
 
     @Override

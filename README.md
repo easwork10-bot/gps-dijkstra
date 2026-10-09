@@ -89,3 +89,7 @@ Unreachable destinations return a singleton destination path with infinite dista
 ## Validation evidence
 
 [audit-evidence](audit-evidence/) contains original startup failure, successful compilation summaries, native and container build/test results, and restored GUI startup evidence. Full local logs are also retained outside Git in the recovery workspace. No results here depend on the historical compiled files or IDE state.
+
+## Conservative cleanup
+
+See [CLEANUP.md](CLEANUP.md) for the behavior-preserving quality pass and validation.

@@ -1,0 +1,99 @@
+GPS cleanup validation, 2026-10-09
+
+GPS cleanup baseline-test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in PriorityQTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.516 s
+[INFO] Finished at: 2026-10-09T11:28:29+02:00
+[INFO] ------------------------------------------------------------------------
+
+GPS cleanup baseline-package
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ gps-dijkstra ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.836 s
+[INFO] Finished at: 2026-10-09T11:28:35+02:00
+[INFO] ------------------------------------------------------------------------
+
+GPS cleanup group1
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in PriorityQTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.366 s
+[INFO] Finished at: 2026-10-09T11:31:00+02:00
+[INFO] ------------------------------------------------------------------------
+
+GPS cleanup group2
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in PriorityQTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.079 s
+[INFO] Finished at: 2026-10-09T11:31:47+02:00
+[INFO] ------------------------------------------------------------------------
+
+GPS cleanup final-test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in PriorityQTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.664 s
+[INFO] Finished at: 2026-10-09T11:32:13+02:00
+[INFO] ------------------------------------------------------------------------
+
+GPS cleanup final-package
+[INFO] 
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ gps-dijkstra ---
+[INFO] Building jar: C:\Users\Kickfooter\Desktop\Projekts\gps-dijkstra\target\gps-dijkstra.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.692 s
+[INFO] Finished at: 2026-10-09T11:32:17+02:00
+[INFO] ------------------------------------------------------------------------
+
+GPS cleanup docker
+#12 exporting layers
+#12 exporting layers 0.9s done
+#12 exporting manifest sha256:22ceaffa380a436793a4a8272367177035ec7256a1fe9cb112b80a8c71ae4487 0.0s done
+#12 exporting config sha256:f414085659d47d981aa1eb1569a14b042c6f8eb392629d0050df463c6c310d29 0.0s done
+#12 exporting attestation manifest sha256:e873b59b16c13e1fcc4762d73c60e49ac86774f70d69424f23277456bfe934fd 0.0s done
+#12 exporting manifest list sha256:b7feccd7222c4cca2a33c485168b0f136a437cbfc1b96a81aa07315d13d4abd4 0.0s done
+#12 naming to docker.io/library/gps-dijkstra:latest done
+#12 unpacking to docker.io/library/gps-dijkstra:latest
+#12 unpacking to docker.io/library/gps-dijkstra:latest 0.5s done
+#12 DONE 1.6s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/v8shat2fs5p3j4kqgezw1aco5
