@@ -17,8 +17,6 @@
     </dependency>
   </dependencies>
   <build>
-    <!-- Keep the recovered course source layout and default package intact. -->
-    <sourceDirectory>GPSprojekt/src</sourceDirectory>
     <finalName>gps-dijkstra</finalName>
     <plugins>
       <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-clean-plugin</artifactId><version>3.4.0</version></plugin>

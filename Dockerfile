@@ -2,7 +2,7 @@
 FROM maven:3.9.9-eclipse-temurin-11@sha256:8d3b35643e52d707b16a3e9b52698be1b75c2b45beb5d0e37d35e881f0a18ced AS build
 WORKDIR /workspace
 COPY pom.xml ./
-COPY GPSprojekt/src ./GPSprojekt/src
+COPY src/main ./src/main
 COPY src/test ./src/test
 COPY 760_tatorter.csv edges_760_tatorter.csv ./
 RUN mvn -B clean verify

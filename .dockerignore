@@ -5,4 +5,4 @@ target
 *.zip
 *.class
 *.log
-audit-evidence
+docs
